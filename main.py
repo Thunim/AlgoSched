@@ -1,5 +1,5 @@
 """
-CPU Scheduling Simulator
+AlgoSched
 This program simulates varius CPU scheduling algorithms such as determine which process will use the CPU
 first. FCFS (First Come, First Served ) executes processes based on their arrival order,
 while SJF (Shortest Job First - Non-preemptive) selects the process with the shortest Burst Time and 
@@ -9,7 +9,7 @@ Preemptive Priority Scheduling (- preemptive) executes the process with the high
 the current process when a higher-priority process arrives. This program validate data; simulate each algorithm;
 create a Gantt chart/timeline; calculate CT, TAT=CT-AT, WT=TAT-BT, RT=first start-AT; compute averages.
 
-Developed by Group 3: (Bezalel Urim O. Siglos, Jolo Majhid C. Mercado, Christian Gerald R. Chavez, )
+Developed by Group 3: (Bezalel Urim O. Siglos, Jolo Majhid C. Mercado, Christian Gerald R. Chavez, Furto, Benhar R.)
 
 Files:
     main.py     - menu, input, and result display (run this file)
